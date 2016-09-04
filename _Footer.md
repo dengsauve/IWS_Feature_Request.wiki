@@ -1,0 +1,1 @@
+# All elements of this project use open source technologies.
