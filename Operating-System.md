@@ -1,4 +1,4 @@
-# Operating System
+# About
 
 The server OS is a **Virtualized** Ubuntu Server 14.04.05 "Trusty Tarh".
 
